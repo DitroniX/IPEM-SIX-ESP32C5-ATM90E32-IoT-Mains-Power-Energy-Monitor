@@ -133,7 +133,7 @@ The IPEM SIX board can be used in a number of projects and installations such as
 
 ## **Further Information**
 
-Additional information, and other technical details on this project, maybe found in the related repository pages.
+Additional information, and other technical details on this project, may be found in the related repository pages.
 
 **Repository Folders**
 
