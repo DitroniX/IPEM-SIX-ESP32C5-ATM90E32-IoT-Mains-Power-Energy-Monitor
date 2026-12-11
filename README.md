@@ -55,7 +55,7 @@ Designed as a professional-grade residential and small commercial energy monitor
 
 ### ESPHome
 
-Full integration has been provided for [IPEM SIX within Home Assistant](https://github.com/DitroniX/Home-Assistant-Dev/tree/main/YAML%20Examples/IPEM%20SIX).
+Full integration has been provided for [IPEM SIX within Home Assistant](https://ditronix.github.io/code/Home-Assistant-Dev/YAML%20Examples/IPEM%20SIX/).
 
 ### Current Monitoring and Interfaces
 A range of the mains current sensors (CT Clamps) maybe connected. This allows for **IPEM SIX** to be used for both lower current Home systems and Industrial or commercial installations.
@@ -122,7 +122,7 @@ Buy IPEM SIX boards and complete kits directly from DitroniX. The complete kit i
 
 -   26-07-29 - IPEM SIX now in stock.
 -   26-07-09 - FLIX Lite for IPEM SIX uploaded.  This is a bring up application and is flashed to all boards prior to shipping.
--   26-06-20 - Added a complete IPEM SIX - [ESPHome Home Assistant Integration](https://github.com/DitroniX/Home-Assistant-Dev/tree/main/YAML%20Examples/IPEM%20SIX).
+-   26-06-20 - Added a complete IPEM SIX - [ESPHome Home Assistant Integration](https://ditronix.github.io/code/Home-Assistant-Dev/YAML%20Examples/IPEM%20SIX/).
 -   26-06-17 - IPEM SIX Proto boards sucessfuly completed testing. Now in production.
 -   26-06-04 - IPEM SIX design in complete and Proto board in production. Still plan for availability around end of June.
 -   26-05-30 - Update: The IPEM SIX is still planned for June, although has shifted back slighty due to other projects.
