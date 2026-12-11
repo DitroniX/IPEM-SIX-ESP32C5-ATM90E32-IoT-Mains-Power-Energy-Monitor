@@ -1,5 +1,34 @@
 # IPEM SIX | ESP32C5 ATM90E32 IoT Mains Power Energy Monitor
 
+<!-- ditronix-code-index -->
+## Example index
+
+Open the selected sketch from its own folder in Arduino IDE. Use the board, libraries and serial settings specified in the sketch or its own README, then select the board and port before uploading.
+
+| Folder | Contents |
+| --- | --- |
+| [ADS1115 ADC Test](ADS1115_ADC_Test/) | Arduino sketches. |
+| [C5 Default Port Mapping](C5_Default_Port_Mapping/) | Arduino sketches. |
+| [EEPROM ReadOnly Test](EEPROM_ReadOnly_Test/) | Arduino sketches. |
+| [EEPROM WriteRead Test](EEPROM_WriteRead_Test/) | Arduino sketches. |
+| [GetMAC Serial Test](GetMAC_Serial_Test/) | Arduino sketches. |
+| [GP14 Mixed Mode GPIO Test](GP14_Mixed_Mode_GPIO_Test/) | Arduino sketches. |
+| [GPIO Input Test](GPIO_Input_Test/) | Arduino sketches. |
+| [I2C Port Scanner Test](I2C_Port_Scanner_Test/) | Arduino sketches. |
+| [MicroSD Test](MicroSD_Test/) | Arduino sketches. |
+| [OLED Test](OLED_Test/) | Arduino sketches. |
+| [OPTO PWM Test](OPTO_PWM_Test/) | Arduino sketches. |
+| [Panel Test](Panel_Test/) | Arduino sketches. |
+| [PWM Test](PWM_Test/) | Arduino sketches. |
+| [RGB LED Test](RGB_LED_Test/) | Arduino sketches. |
+| [RS-485 EN Toggle Test](RS-485_EN_Toggle_Test/) | Arduino sketches. |
+| [RS 485 Comms RX Test](RS_485_Comms_RX_Test/) | Arduino sketches. |
+| [RS 485 Comms TX Test](RS_485_Comms_TX_Test/) | Arduino sketches. |
+| [TMP102 Test](TMP102_Test/) | Arduino sketches. |
+| [User Button Test](User_Button_Test/) | Arduino sketches. |
+| [WiFi Scan Test](WiFi_Scan_Test/) | Arduino sketches. |
+<!-- /ditronix-code-index -->
+
 ------------
 
 This folder contains Example Source Code.
@@ -54,4 +83,3 @@ Electronics Engineer | Software Developer | R&D Support | RF Engineering | Produ
 Life is one long exciting learning curve, help others by setting the seed to knowledge.
 
 ![DitroniX Supporting STEM](https://hackster.imgix.net/uploads/attachments/1606838/stem_ambassador_-_100_volunteer_badge_edxfxlrfbc1_bjdqharfoe1_xbqi2KUcri.png?auto=compress%2Cformat&w=540&fit=max)
-

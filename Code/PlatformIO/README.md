@@ -1,5 +1,15 @@
 # IPEM SIX | ESP32C5 ATM90E32 IoT Mains Power Energy Monitor
 
+<!-- ditronix-code-index -->
+## Example index
+
+Open the individual example folder containing `platformio.ini`. Read that file for the board, dependencies and serial settings. Build with `pio run`, upload with `pio run -t upload`, and open the monitor with `pio device monitor`. Select the correct port if auto-detection fails.
+
+| Folder | Contents |
+| --- | --- |
+| [FliX Lite Development Code for IPEM SIX](FliX%20Lite%20Development%20Code%20for%20IPEM%20SIX/) | PlatformIO project files and examples. |
+<!-- /ditronix-code-index -->
+
 ------------
 
 This folder contains Example Source Code.
@@ -54,4 +64,3 @@ Electronics Engineer | Software Developer | R&D Support | RF Engineering | Produ
 Life is one long exciting learning curve, help others by setting the seed to knowledge.
 
 ![DitroniX Supporting STEM](https://hackster.imgix.net/uploads/attachments/1606838/stem_ambassador_-_100_volunteer_badge_edxfxlrfbc1_bjdqharfoe1_xbqi2KUcri.png?auto=compress%2Cformat&w=540&fit=max)
-
