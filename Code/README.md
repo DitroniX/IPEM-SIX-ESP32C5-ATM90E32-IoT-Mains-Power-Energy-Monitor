@@ -1,5 +1,12 @@
 # IPEM SIX | ESP32C5 ATM90E32 IoT Mains Power Energy Monitor
 
+## Reference documents
+
+- [CT clamps](https://ditronix.github.io/projects/ipem-six/AC-Current-and-Power---CT-Clamps)
+- [Rogowski coils](https://ditronix.github.io/projects/ipem-six/AC-Current-and-Power---Rogowski-Coils)
+- [ATM90E32AS firmware example values](https://ditronix.github.io/projects/ipem-six/ATM90E32AS-firmware-example-values)
+- [ATM90E32 register reference](https://ditronix.github.io/projects/ipem-six/ATM90E32-Registers)
+
 <!-- ditronix-code-index -->
 ## Example index
 
