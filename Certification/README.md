@@ -44,7 +44,13 @@ These reports cover the named radio modules and the tests identified in each rep
 - [ESP32-C5-WROOM-1 ANATEL](ESP32-C5-WROOM-1%20ANATEL.pdf)
 - [ESP32-C5-WROOM-1U IC](ESP32-C5-WROOM-1U%C2%A0IC.pdf)
 
-## Wireless programme and interoperability records
+### RF test tools
+
+[RF test tools in Code Docs](https://docs.ditronix.net/code/rf-test-tools/) explains the vendor firmware and reference examples.
+
+- [ESP32-C5 RF test guide](https://docs.espressif.com/projects/esp-test-tools/en/latest/esp32c5/development_stage/rf_test_guide/rf_test_guide.html)
+
+## Wireless programme and interoperability records (includes Bluetooth / BLE)
 
 - [ESP32-C5 modules BQB certificaiton - Qualified Product Details](ESP32-C5%20modules%20BQB%20certificaiton%20-%20Qualified%20Product%20Details.pdf)
 - [ESP32-C5-WROOM-1U WFA](ESP32-C5-WROOM-1U%20WFA.pdf)
