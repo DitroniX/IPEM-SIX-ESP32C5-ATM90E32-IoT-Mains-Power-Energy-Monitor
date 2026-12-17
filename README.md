@@ -1,15 +1,6 @@
 # IPEM SIX | ESP32C5 | DUAL ATM90E32AS IoT Mains Power Energy Monitor
 
-<!-- codex-root-tree -->
-## Firmware and code tree
-
-```text
-Code/
-├── Arduino/
-└── PlatformIO/
-    └── FliX Lite Development Code for IPEM SIX/
-```
-<!-- /codex-root-tree -->
+[Firmware and examples](Code/) · [ATM90E32 register reference](https://ditronix.github.io/projects/ipem-six/ATM90E32-Registers)
 
 ## Reference documents
 
