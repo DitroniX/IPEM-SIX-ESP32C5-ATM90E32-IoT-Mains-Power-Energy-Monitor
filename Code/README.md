@@ -25,18 +25,26 @@ Read the chosen example’s README, configuration and source header before build
 ```text
 Code/
 ├── Arduino/                         Standalone peripheral examples
-│   ├── ADS1115_ADC_Test/
-│   ├── DS3231SN_Test/ (RTC examples)
-│   ├── EEPROM_ReadOnly_Test/
-│   ├── EEPROM_WriteRead_Test/
-│   ├── I2C_Port_Scanner_Test/
-│   ├── MicroSD_Test/
-│   ├── OLED_Test/
-│   ├── OPTO_PWM_Test/
-│   ├── Panel_Test/
-│   ├── RS_485_Comms_RX_Test/
-│   ├── RS_485_Comms_TX_Test/
-│   └── TMP102_Test/
+│   ├── ADS1115_ADC_Test/             ADS1115 ADC
+│   ├── C5_Default_Port_Mapping/      Default GPIO mapping
+│   ├── EEPROM_ReadOnly_Test/         EEPROM read
+│   ├── EEPROM_WriteRead_Test/        EEPROM read/write
+│   ├── GetMAC_Serial_Test/           MAC address
+│   ├── GP14_Mixed_Mode_GPIO_Test/    Mixed-mode GPIO
+│   ├── GPIO_Input_Test/              GPIO inputs
+│   ├── I2C_Port_Scanner_Test/        I²C scanner
+│   ├── MicroSD_Test/                 microSD
+│   ├── OLED_Test/                    OLED
+│   ├── OPTO_PWM_Test/                Opto PWM
+│   ├── Panel_Test/                   Panel interface
+│   ├── PWM_Test/                     PWM output
+│   ├── RGB_LED_Test/                 RGB LED
+│   ├── RS_485_Comms_RX_Test/         RS-485 receive
+│   ├── RS_485_Comms_TX_Test/         RS-485 transmit
+│   ├── RS-485_EN_Toggle_Test/        RS-485 enable
+│   ├── TMP102_Test/                  TMP102 temperature
+│   ├── User_Button_Test/             User button
+│   └── WiFi_Scan_Test/               Wi-Fi scan
 └── PlatformIO/
     └── FliX Lite Development Code for IPEM SIX/
 ```
@@ -84,15 +92,4 @@ Life is one long exciting learning curve, help others by setting the seed to kno
 
 <p align="center"><a href="https://www.stem.org.uk/"><img src="https://raw.githubusercontent.com/DitroniX/DitroniX/main/Files/STEM%20Learning.png" alt="DitroniX supporting STEM Learning" width="49%"></a> <img src="https://raw.githubusercontent.com/DitroniX/DitroniX/main/Files/STEM%20Ambassadors%20Volunteer.png" alt="STEM Ambassadors Volunteer" width="49%"></p>
 
-<!-- codex-code-tree -->
-## Code tree
-
-```text
-Code/
-├── Arduino/
-├── PlatformIO/
-```
-
-This tree lists the firmware and example areas in this repository.
-<!-- /codex-code-tree -->
 
