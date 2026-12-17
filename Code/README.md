@@ -20,6 +20,27 @@ Read the chosen example’s README, configuration and source header before build
 | [PlatformIO](PlatformIO/) | PlatformIO projects with a platformio.ini for target board, libraries, upload and serial settings. |
 <!-- /ditronix-code-index -->
 
+## Firmware tree
+
+```text
+Code/
+├── Arduino/                         Standalone peripheral examples
+│   ├── ADS1115_ADC_Test/
+│   ├── DS3231SN_Test/ (RTC examples)
+│   ├── EEPROM_ReadOnly_Test/
+│   ├── EEPROM_WriteRead_Test/
+│   ├── I2C_Port_Scanner_Test/
+│   ├── MicroSD_Test/
+│   ├── OLED_Test/
+│   ├── OPTO_PWM_Test/
+│   ├── Panel_Test/
+│   ├── RS_485_Comms_RX_Test/
+│   ├── RS_485_Comms_TX_Test/
+│   └── TMP102_Test/
+└── PlatformIO/
+    └── FliX Lite Development Code for IPEM SIX/
+```
+
 ------------
 
 [![ESPHome - Home Assistant Integrations](https://github.com/DitroniX/DitroniX/blob/main/Files/Home%20Assistant%20-ESPHome%20Integration.png?raw=true)](https://ditronix.github.io/projects/home-assistant/)
