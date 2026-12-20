@@ -1,13 +1,31 @@
 # FliX - DitroniX Power Energy Monitor Firmware
 
+## Project files
+
+<!-- ditronix-project-tree -->
+```text
+FliX Lite Development Code for IPEM SIX/
+├── include/
+│   ├── ATM90E3x.h
+│   └── Hardware.h
+├── src/
+│   ├── ATM90E3x.cpp
+│   └── main.cpp
+├── Example Output E32.md
+├── platformio.ini
+└── README.md
+```
+<!-- /ditronix-project-tree -->
+
 **PlatformIO environment** · `esp32c5` (board `esp32-c5-devkitc-1`). Use this project’s `platformio.ini`. Build with `pio run -e esp32c5`, then add `-t upload` to upload.
 
 ## Reference documents
 
-- [CT clamps](https://ditronix.github.io/projects/ipem-six/AC-Current-and-Power---CT-Clamps)
-- [Rogowski coils](https://ditronix.github.io/projects/ipem-six/AC-Current-and-Power---Rogowski-Coils)
-- [ATM90E32AS firmware example values](https://ditronix.github.io/projects/ipem-six/ATM90E32AS-firmware-example-values)
-- [ATM90E32 register reference](https://ditronix.github.io/projects/ipem-six/ATM90E32-Registers)
+- [Board devices and functions](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/wiki/Board-Devices-and-Functions)
+- [CT clamps](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/wiki/AC-Current-and-Power---CT-Clamps)
+- [Rogowski coils](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/wiki/AC-Current-and-Power---Rogowski-Coils)
+- [ATM90E32 register reference](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/wiki/ATM90E32-Registers)
+- [ATM90E32AS firmware example values](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/wiki/ATM90E32AS-firmware-example-values)
 
 ## FliX Lite Development Code for IPEM SIX
 
