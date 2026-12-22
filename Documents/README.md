@@ -1,15 +1,20 @@
 # IPEM SIX datasheets and design information
 
+<!-- schematic-pdf-table:start -->
+## Schematic PDF downloads
+
+The colour PDF helps distinguish signals and connections when viewing the schematic on screen. The BK (black) PDF gives fine lines and small component labels stronger contrast, which can make them clearer on some printers, particularly in monochrome. Choose the version that reads best on your printer, and always use the drawing revision that matches your board.
+
+| Board revision | Colour PDF | BK (black) PDF |
+| --- | --- | --- |
+| 102 — 1.2607.102 | [Colour](Schematics/IPEM%20SIX%20ESP32-C5-WROOM-1-N8R8%20ATM90E32AS%201.2607.102%20Schematic.pdf) | [BK (black)](Schematics/IPEM%20SIX%20ESP32-C5-WROOM-1-N8R8%20ATM90E32AS%201.2607.102%20Schematic%20BK.pdf) |
+<!-- schematic-pdf-table:end -->
+
 <!-- ditronix-resource-guide -->
 
 Hardware reference files, component documents and design graphics available in this folder.
 
 [IPEM SIX documentation](https://ditronix.github.io/projects/ipem-six/) · [Certification](Certification/README.md)
-
-## Schematics and system overviews (PDF)
-
-- [IPEM SIX ESP32-C5-WROOM-1-N8R8 ATM90E32AS 1.2607.102 Schematic BLK](Schematics/IPEM%20SIX%20ESP32-C5-WROOM-1-N8R8%20ATM90E32AS%201.2607.102%20Schematic%20BK.pdf)
-- [IPEM SIX ESP32-C5-WROOM-1-N8R8 ATM90E32AS 1.2607.102 Schematic](Schematics/IPEM%20SIX%20ESP32-C5-WROOM-1-N8R8%20ATM90E32AS%201.2607.102%20Schematic.pdf)
 
 ## Datasheets, manuals and reference PDFs
 
@@ -107,7 +112,6 @@ This folder contains applicable datasheets and design information.
 ---
 
 DitroniX · STEM technology for the community · IPEM SIX
-
 
 <!-- FILE INDEX START -->
 ## Contents
