@@ -81,12 +81,12 @@
     "Datasheets and Information/IPEM SIX ATM90E32 Registers.pdf": "Documents/Diagrams/IPEM SIX ATM90E32 Registers.pdf",
     "Datasheets and Information/IPEM SIX CT Clamp connected to Consumer Unit Tails.jpg": "Images/IPEM SIX CT Clamp connected to Consumer Unit Tails.jpg",
     "Datasheets and Information/IPEM SIX Current Monitoring.png": "Documents/Diagrams/IPEM SIX Current Monitoring.png",
-    "Datasheets and Information/IPEM SIX ESP32-C5-WROOM-1-N8R8 ATM90E32AS 1.2607.102 Schematic BLK.pdf": "Documents/Schematics/IPEM SIX ESP32-C5-WROOM-1-N8R8 ATM90E32AS 1.2607.102 Schematic BLK.pdf",
+    "Datasheets and Information/IPEM SIX ESP32-C5-WROOM-1-N8R8 ATM90E32AS 1.2607.102 Schematic BLK.pdf": "Documents/Schematics/IPEM SIX ESP32-C5-WROOM-1-N8R8 ATM90E32AS 1.2607.102 Schematic BK.pdf",
     "Datasheets and Information/IPEM SIX ESP32-C5-WROOM-1-N8R8 ATM90E32AS 1.2607.102 Schematic.pdf": "Documents/Schematics/IPEM SIX ESP32-C5-WROOM-1-N8R8 ATM90E32AS 1.2607.102 Schematic.pdf",
-    "Datasheets and Information/IPEM SIX ESP32-C5-WROOM-1-N8R8 ATM90E32AS 1.2607.102 p1.png": "Documents/Schematics/IPEM SIX ESP32-C5-WROOM-1-N8R8 ATM90E32AS 1.2607.102 p1.png",
-    "Datasheets and Information/IPEM SIX ESP32-C5-WROOM-1-N8R8 ATM90E32AS 1.2607.102 p2.png": "Documents/Schematics/IPEM SIX ESP32-C5-WROOM-1-N8R8 ATM90E32AS 1.2607.102 p2.png",
-    "Datasheets and Information/IPEM SIX ESP32-C5-WROOM-1-N8R8 ATM90E32AS 1.2607.102 p3.png": "Documents/Schematics/IPEM SIX ESP32-C5-WROOM-1-N8R8 ATM90E32AS 1.2607.102 p3.png",
-    "Datasheets and Information/IPEM SIX ESP32-C5-WROOM-1-N8R8 ATM90E32AS 1.2607.102 p4.png": "Documents/Schematics/IPEM SIX ESP32-C5-WROOM-1-N8R8 ATM90E32AS 1.2607.102 p4.png",
+    "Datasheets and Information/IPEM SIX ESP32-C5-WROOM-1-N8R8 ATM90E32AS 1.2607.102 p1.png": "Documents/Schematics/IPEM SIX ESP32-C5-WROOM-1-N8R8 ATM90E32AS 1.2607.102 Schematic.pdf",
+    "Datasheets and Information/IPEM SIX ESP32-C5-WROOM-1-N8R8 ATM90E32AS 1.2607.102 p2.png": "Documents/Schematics/IPEM SIX ESP32-C5-WROOM-1-N8R8 ATM90E32AS 1.2607.102 Schematic.pdf",
+    "Datasheets and Information/IPEM SIX ESP32-C5-WROOM-1-N8R8 ATM90E32AS 1.2607.102 p3.png": "Documents/Schematics/IPEM SIX ESP32-C5-WROOM-1-N8R8 ATM90E32AS 1.2607.102 Schematic.pdf",
+    "Datasheets and Information/IPEM SIX ESP32-C5-WROOM-1-N8R8 ATM90E32AS 1.2607.102 p4.png": "Documents/Schematics/IPEM SIX ESP32-C5-WROOM-1-N8R8 ATM90E32AS 1.2607.102 Schematic.pdf",
     "Datasheets and Information/IPEM SIX Logo Mono.png": "Images/IPEM SIX Logo Mono.png",
     "Datasheets and Information/IPEM SIX Logo.png": "Images/IPEM SIX Logo.png",
     "Datasheets and Information/IPEM SIX Pin Matrix.png": "Documents/Diagrams/IPEM SIX Pin Matrix.png",
@@ -121,7 +121,12 @@
     "Datasheets and Information/esp-idf-en-v5.3-esp32c5 Programming.pdf": "Documents/Guides/esp-idf-en-v5.3-esp32c5 Programming.pdf",
     "Datasheets and Information/esp32-c5-wroom-1_wroom-1u_datasheet_en.pdf": "Documents/Datasheets/esp32-c5-wroom-1_wroom-1u_datasheet_en.pdf",
     "docs/brochure/article.html": "Documents/Brochure/article.html",
-    "docs/brochure/brochure.css": "Documents/Brochure/brochure.css"
+    "docs/brochure/brochure.css": "Documents/Brochure/brochure.css",
+    "Documents/Schematics/IPEM SIX ESP32-C5-WROOM-1-N8R8 ATM90E32AS 1.2607.102 Schematic BLK.pdf": "Documents/Schematics/IPEM SIX ESP32-C5-WROOM-1-N8R8 ATM90E32AS 1.2607.102 Schematic BK.pdf",
+    "Documents/Schematics/IPEM SIX ESP32-C5-WROOM-1-N8R8 ATM90E32AS 1.2607.102 p1.png": "Documents/Schematics/IPEM SIX ESP32-C5-WROOM-1-N8R8 ATM90E32AS 1.2607.102 Schematic.pdf",
+    "Documents/Schematics/IPEM SIX ESP32-C5-WROOM-1-N8R8 ATM90E32AS 1.2607.102 p2.png": "Documents/Schematics/IPEM SIX ESP32-C5-WROOM-1-N8R8 ATM90E32AS 1.2607.102 Schematic.pdf",
+    "Documents/Schematics/IPEM SIX ESP32-C5-WROOM-1-N8R8 ATM90E32AS 1.2607.102 p3.png": "Documents/Schematics/IPEM SIX ESP32-C5-WROOM-1-N8R8 ATM90E32AS 1.2607.102 Schematic.pdf",
+    "Documents/Schematics/IPEM SIX ESP32-C5-WROOM-1-N8R8 ATM90E32AS 1.2607.102 p4.png": "Documents/Schematics/IPEM SIX ESP32-C5-WROOM-1-N8R8 ATM90E32AS 1.2607.102 Schematic.pdf"
   },
   "directories": {
     "Datasheets and Information": "Documents",
@@ -130,5 +135,18 @@
     "docs/brochure": "Documents/Brochure",
     "docs": "Documents"
   },
-  "wikiAssets": {}
+  "wikiAssets": {},
+  "schematics": {
+    "latest": "1.2607.102",
+    "files": [
+      {
+        "file": "Documents/Schematics/IPEM SIX ESP32-C5-WROOM-1-N8R8 ATM90E32AS 1.2607.102 Schematic.pdf",
+        "sha256": "e0db971d146b0801a8ee4c119e4f2508b890b0dadbe643c3d68a1b4808544bc1"
+      },
+      {
+        "file": "Documents/Schematics/IPEM SIX ESP32-C5-WROOM-1-N8R8 ATM90E32AS 1.2607.102 Schematic BK.pdf",
+        "sha256": "006a7d050aca986faf5a60d22c6939080859dc3010d9f18148584d9b2a1dbd3a"
+      }
+    ]
+  }
 }

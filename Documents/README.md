@@ -8,7 +8,7 @@ Hardware reference files, component documents and design graphics available in t
 
 ## Schematics and system overviews (PDF)
 
-- [IPEM SIX ESP32-C5-WROOM-1-N8R8 ATM90E32AS 1.2607.102 Schematic BLK](Schematics/IPEM%20SIX%20ESP32-C5-WROOM-1-N8R8%20ATM90E32AS%201.2607.102%20Schematic%20BLK.pdf)
+- [IPEM SIX ESP32-C5-WROOM-1-N8R8 ATM90E32AS 1.2607.102 Schematic BLK](Schematics/IPEM%20SIX%20ESP32-C5-WROOM-1-N8R8%20ATM90E32AS%201.2607.102%20Schematic%20BK.pdf)
 - [IPEM SIX ESP32-C5-WROOM-1-N8R8 ATM90E32AS 1.2607.102 Schematic](Schematics/IPEM%20SIX%20ESP32-C5-WROOM-1-N8R8%20ATM90E32AS%201.2607.102%20Schematic.pdf)
 
 ## Datasheets, manuals and reference PDFs
@@ -80,10 +80,6 @@ Hardware reference files, component documents and design graphics available in t
 - [IPEM SIX AC Input](Diagrams/IPEM%20SIX%20AC%20Input.png)
 - [IPEM SIX CT Clamp connected to Consumer Unit Tails](../Images/IPEM%20SIX%20CT%20Clamp%20connected%20to%20Consumer%20Unit%20Tails.jpg)
 - [IPEM SIX Current Monitoring](Diagrams/IPEM%20SIX%20Current%20Monitoring.png)
-- [IPEM SIX ESP32-C5-WROOM-1-N8R8 ATM90E32AS 1.2607.102 p1](Schematics/IPEM%20SIX%20ESP32-C5-WROOM-1-N8R8%20ATM90E32AS%201.2607.102%20p1.png)
-- [IPEM SIX ESP32-C5-WROOM-1-N8R8 ATM90E32AS 1.2607.102 p2](Schematics/IPEM%20SIX%20ESP32-C5-WROOM-1-N8R8%20ATM90E32AS%201.2607.102%20p2.png)
-- [IPEM SIX ESP32-C5-WROOM-1-N8R8 ATM90E32AS 1.2607.102 p3](Schematics/IPEM%20SIX%20ESP32-C5-WROOM-1-N8R8%20ATM90E32AS%201.2607.102%20p3.png)
-- [IPEM SIX ESP32-C5-WROOM-1-N8R8 ATM90E32AS 1.2607.102 p4](Schematics/IPEM%20SIX%20ESP32-C5-WROOM-1-N8R8%20ATM90E32AS%201.2607.102%20p4.png)
 - [IPEM SIX Logo Mono](../Images/IPEM%20SIX%20Logo%20Mono.png)
 - [IPEM SIX Logo](../Images/IPEM%20SIX%20Logo.png)
 - [IPEM SIX Pin Matrix](Diagrams/IPEM%20SIX%20Pin%20Matrix.png)
