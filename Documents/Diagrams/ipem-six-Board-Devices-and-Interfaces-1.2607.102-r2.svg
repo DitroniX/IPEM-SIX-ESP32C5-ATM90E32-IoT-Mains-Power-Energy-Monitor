@@ -55,13 +55,13 @@
 <text x="1100" y="830" font-size="22" font-weight="400" fill="#596579" text-anchor="middle">Pins shown are GPIO numbers</text>
 </g>
 <polyline data-wire="host--adc" points="1100,580 1100,445 310,445 310,400" fill="none" stroke="#F4F6FB" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
-<polyline points="1100,580 1100,445 310,445 310,400" fill="none" stroke="#087F80" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#i2c-end)" marker-start="url(#i2c-start)"/>
+<polyline points="1100,580 1100,445 310,445 310,400" fill="none" stroke="#087F80" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"  marker-end="url(#i2c-end)" marker-start="url(#i2c-start)"/>
 <polyline data-wire="host--temperature" points="1100,580 1100,445 790,445 790,400" fill="none" stroke="#F4F6FB" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
-<polyline points="1100,580 1100,445 790,445 790,400" fill="none" stroke="#087F80" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#i2c-end)" marker-start="url(#i2c-start)"/>
+<polyline points="1100,580 1100,445 790,445 790,400" fill="none" stroke="#087F80" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"  marker-end="url(#i2c-end)" marker-start="url(#i2c-start)"/>
 <polyline data-wire="host--eeprom" points="1100,580 1100,445 1270,445 1270,400" fill="none" stroke="#F4F6FB" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
-<polyline points="1100,580 1100,445 1270,445 1270,400" fill="none" stroke="#087F80" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#i2c-end)" marker-start="url(#i2c-start)"/>
+<polyline points="1100,580 1100,445 1270,445 1270,400" fill="none" stroke="#087F80" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"  marker-end="url(#i2c-end)" marker-start="url(#i2c-start)"/>
 <polyline data-wire="host--i2c-expansion" points="1100,580 1100,445 1820,445 1820,400" fill="none" stroke="#F4F6FB" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
-<polyline points="1100,580 1100,445 1820,445 1820,400" fill="none" stroke="#087F80" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#i2c-end)" marker-start="url(#i2c-start)"/>
+<polyline points="1100,580 1100,445 1820,445 1820,400" fill="none" stroke="#087F80" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"  marker-end="url(#i2c-end)" marker-start="url(#i2c-start)"/>
 <rect x="60" y="540" width="730" height="600" rx="18" fill="#F8FAFE" stroke="#D8DFEB" />
 <rect x="80" y="557" width="34" height="34" rx="8" fill="#E9E4F5" stroke="none" />
 <text x="97" y="581" font-size="18" font-weight="700" fill="#241B41" text-anchor="middle">02</text>
@@ -101,17 +101,17 @@
 <text x="440" y="1102" font-size="18" font-weight="400" fill="#596579" text-anchor="start">Three CT / Rogowski channels</text>
 </g>
 <polyline data-wire="voltage--meter-a" points="400,705 400,735 230,735 230,785" fill="none" stroke="#F4F6FB" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
-<polyline points="400,705 400,735 230,735 230,785" fill="none" stroke="#B34568" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#gpio-end)" />
+<polyline points="400,705 400,735 230,735 230,785" fill="none" stroke="#B34568" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"  marker-end="url(#gpio-end)" />
 <polyline data-wire="voltage--meter-b" points="400,705 400,735 565,735 565,785" fill="none" stroke="#F4F6FB" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
-<polyline points="400,705 400,735 565,735 565,785" fill="none" stroke="#B34568" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#gpio-end)" />
+<polyline points="400,705 400,735 565,735 565,785" fill="none" stroke="#B34568" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"  marker-end="url(#gpio-end)" />
 <polyline data-wire="current-a--meter-a" points="230,1030 230,965" fill="none" stroke="#F4F6FB" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
-<polyline points="230,1030 230,965" fill="none" stroke="#B34568" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#gpio-end)" />
+<polyline points="230,1030 230,965" fill="none" stroke="#B34568" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"  marker-end="url(#gpio-end)" />
 <polyline data-wire="current-b--meter-b" points="565,1030 565,965" fill="none" stroke="#F4F6FB" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
-<polyline points="565,1030 565,965" fill="none" stroke="#B34568" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#gpio-end)" />
+<polyline points="565,1030 565,965" fill="none" stroke="#B34568" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"  marker-end="url(#gpio-end)" />
 <polyline data-wire="host--meter-a" points="880,740 810,740 810,760 397,760 397,850 375,850" fill="none" stroke="#F4F6FB" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
-<polyline points="880,740 810,740 810,760 397,760 397,850 375,850" fill="none" stroke="#2864C4" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#spi-end)" marker-start="url(#spi-start)"/>
+<polyline points="880,740 810,740 810,760 397,760 397,850 375,850" fill="none" stroke="#2864C4" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"  marker-end="url(#spi-end)" marker-start="url(#spi-start)"/>
 <polyline data-wire="host--meter-b" points="880,740 810,740 810,850 710,850" fill="none" stroke="#F4F6FB" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
-<polyline points="880,740 810,740 810,850 710,850" fill="none" stroke="#2864C4" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#spi-end)" marker-start="url(#spi-start)"/>
+<polyline points="880,740 810,740 810,850 710,850" fill="none" stroke="#2864C4" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"  marker-end="url(#spi-end)" marker-start="url(#spi-start)"/>
 <rect x="1450" y="540" width="690" height="230" rx="18" fill="#F8FAFE" stroke="#D8DFEB" />
 <rect x="1470" y="557" width="34" height="34" rx="8" fill="#E9E4F5" stroke="none" />
 <text x="1487" y="581" font-size="18" font-weight="700" fill="#241B41" text-anchor="middle">03</text>
@@ -131,9 +131,9 @@
 <text x="1870" y="713" font-size="18" font-weight="400" fill="#596579" text-anchor="start">Termination / protection</text>
 </g>
 <polyline data-wire="host--rs485" points="1320,680 1490,680" fill="none" stroke="#F4F6FB" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
-<polyline points="1320,680 1490,680" fill="none" stroke="#8651B5" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#uart-end)" marker-start="url(#uart-start)"/>
+<polyline points="1320,680 1490,680" fill="none" stroke="#8651B5" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"  marker-end="url(#uart-end)" marker-start="url(#uart-start)"/>
 <polyline data-wire="rs485--rs485-port" points="1780,680 1850,680" fill="none" stroke="#F4F6FB" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
-<polyline points="1780,680 1850,680" fill="none" stroke="#8651B5" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#uart-end)" marker-start="url(#uart-start)"/>
+<polyline points="1780,680 1850,680" fill="none" stroke="#8651B5" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"  marker-end="url(#uart-end)" marker-start="url(#uart-start)"/>
 <rect x="1450" y="820" width="690" height="205" rx="18" fill="#F8FAFE" stroke="#D8DFEB" />
 <rect x="1470" y="837" width="34" height="34" rx="8" fill="#E9E4F5" stroke="none" />
 <text x="1487" y="861" font-size="18" font-weight="700" fill="#241B41" text-anchor="middle">04</text>
@@ -146,7 +146,7 @@
 <text x="1510" y="983" font-size="18" font-weight="400" fill="#596579" text-anchor="start">TX GPIO11 / RX GPIO12 · boot GPIO28</text>
 </g>
 <polyline data-wire="host--usb" points="1320,810 1400,810 1400,945 1490,945" fill="none" stroke="#F4F6FB" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
-<polyline points="1320,810 1400,810 1400,945 1490,945" fill="none" stroke="#8651B5" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#uart-end)" marker-start="url(#uart-start)"/>
+<polyline points="1320,810 1400,810 1400,945 1490,945" fill="none" stroke="#8651B5" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"  marker-end="url(#uart-end)" marker-start="url(#uart-start)"/>
 <g data-node="opto" data-box="880,1060,440,170">
 <rect x="880" y="1060" width="440" height="170" rx="12" fill="#FFFFFF" stroke="#B34568" stroke-width="2" />
 <rect x="881" y="1073" width="5" height="144" rx="2" fill="#B34568" stroke="none" />
@@ -156,7 +156,7 @@
 <text x="900" y="1184" font-size="20" font-weight="400" fill="#596579" text-anchor="start">Jumper-selected external function</text>
 </g>
 <polyline data-wire="host--opto" points="1100,890 1100,1060" fill="none" stroke="#F4F6FB" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
-<polyline points="1100,890 1100,1060" fill="none" stroke="#B34568" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#gpio-end)" />
+<polyline points="1100,890 1100,1060" fill="none" stroke="#B34568" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"  marker-end="url(#gpio-end)" />
 <g data-node="led" data-box="1450,1100,310,120">
 <rect x="1450" y="1100" width="310" height="120" rx="12" fill="#FFFFFF" stroke="#B34568" stroke-width="2" />
 <rect x="1451" y="1113" width="5" height="94" rx="2" fill="#B34568" stroke="none" />
@@ -165,7 +165,7 @@
 <text x="1470" y="1198" font-size="18" font-weight="400" fill="#596579" text-anchor="start">Meter / supply indicator LEDs</text>
 </g>
 <polyline data-wire="host--led" points="1260,890 1260,1040 1605,1040 1605,1100" fill="none" stroke="#F4F6FB" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
-<polyline points="1260,890 1260,1040 1605,1040 1605,1100" fill="none" stroke="#B34568" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#gpio-end)" />
+<polyline points="1260,890 1260,1040 1605,1040 1605,1100" fill="none" stroke="#B34568" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"  marker-end="url(#gpio-end)" />
 <g data-node="spi-expansion" data-box="1830,1100,310,120">
 <rect x="1830" y="1100" width="310" height="120" rx="12" fill="#FFFFFF" stroke="#2864C4" stroke-width="2" />
 <rect x="1831" y="1113" width="5" height="94" rx="2" fill="#2864C4" stroke="none" />
@@ -174,7 +174,7 @@
 <text x="1850" y="1198" font-size="18" font-weight="400" fill="#596579" text-anchor="start">Independent CS GPIO24</text>
 </g>
 <polyline data-wire="host--spi-expansion" points="1320,750 1370,750 1370,1260 1985,1260 1985,1220" fill="none" stroke="#F4F6FB" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
-<polyline points="1320,750 1370,750 1370,1260 1985,1260 1985,1220" fill="none" stroke="#2864C4" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#spi-end)" marker-start="url(#spi-start)"/>
+<polyline points="1320,750 1370,750 1370,1260 1985,1260 1985,1220" fill="none" stroke="#2864C4" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"  marker-end="url(#spi-end)" marker-start="url(#spi-start)"/>
 <rect x="60" y="1320" width="2080" height="185" rx="18" fill="#F8FAFE" stroke="#D8DFEB" />
 <rect x="80" y="1337" width="34" height="34" rx="8" fill="#E9E4F5" stroke="none" />
 <text x="97" y="1361" font-size="18" font-weight="700" fill="#241B41" text-anchor="middle">05</text>
@@ -210,16 +210,17 @@
 <text x="1860" y="1467" font-size="18" font-weight="400" fill="#596579" text-anchor="start">RGB / selected expansion</text>
 </g>
 <polyline data-wire="input-power--buck" points="600,1440 690,1440" fill="none" stroke="#F4F6FB" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
-<polyline points="600,1440 690,1440" fill="none" stroke="#BC7A16" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#power-end)" />
+<polyline points="600,1440 690,1440" fill="none" stroke="#BC7A16" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"  marker-end="url(#power-end)" />
 <polyline data-wire="buck--rail3" points="1000,1440 1090,1440" fill="none" stroke="#F4F6FB" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
-<polyline points="1000,1440 1090,1440" fill="none" stroke="#BC7A16" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#power-end)" />
+<polyline points="1000,1440 1090,1440" fill="none" stroke="#BC7A16" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"  marker-end="url(#power-end)" />
 <polyline data-wire="rail3--boost" points="1350,1440 1440,1440" fill="none" stroke="#F4F6FB" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
-<polyline points="1350,1440 1440,1440" fill="none" stroke="#BC7A16" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#power-end)" />
+<polyline points="1350,1440 1440,1440" fill="none" stroke="#BC7A16" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"  marker-end="url(#power-end)" />
 <polyline data-wire="boost--rail5" points="1750,1440 1840,1440" fill="none" stroke="#F4F6FB" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
-<polyline points="1750,1440 1840,1440" fill="none" stroke="#BC7A16" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#power-end)" />
+<polyline points="1750,1440 1840,1440" fill="none" stroke="#BC7A16" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"  marker-end="url(#power-end)" />
 <circle cx="790" cy="445" r="5.5" fill="#087F80" stroke="white" stroke-width="1.5"/>
 <circle cx="1270" cy="445" r="5.5" fill="#087F80" stroke="white" stroke-width="1.5"/>
 <circle cx="1100" cy="445" r="5.5" fill="#087F80" stroke="white" stroke-width="1.5"/>
+<circle cx="400" cy="735" r="5.5" fill="#B34568" stroke="white" stroke-width="1.5"/>
 <circle cx="810" cy="760" r="5.5" fill="#2864C4" stroke="white" stroke-width="1.5"/>
 <path d="M76 1533h40" stroke="#087F80" stroke-width="4"/>
 <text x="127" y="1540" font-size="18" font-weight="600" fill="#596579" text-anchor="start">I²C</text>
