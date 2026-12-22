@@ -119,12 +119,16 @@
     "Datasheets and Information/YHDC SCT013 CT Current Clamp Datasheet.pdf": "Documents/Datasheets/YHDC SCT013 CT Current Clamp Datasheet.pdf",
     "Datasheets and Information/YHDC SCT013 CT Current Clamp Test Report.pdf": "Documents/Datasheets/YHDC SCT013 CT Current Clamp Test Report.pdf",
     "Datasheets and Information/esp-idf-en-v5.3-esp32c5 Programming.pdf": "Documents/Guides/esp-idf-en-v5.3-esp32c5 Programming.pdf",
-    "Datasheets and Information/esp32-c5-wroom-1_wroom-1u_datasheet_en.pdf": "Documents/Datasheets/esp32-c5-wroom-1_wroom-1u_datasheet_en.pdf"
+    "Datasheets and Information/esp32-c5-wroom-1_wroom-1u_datasheet_en.pdf": "Documents/Datasheets/esp32-c5-wroom-1_wroom-1u_datasheet_en.pdf",
+    "docs/brochure/article.html": "Documents/Brochure/article.html",
+    "docs/brochure/brochure.css": "Documents/Brochure/brochure.css"
   },
   "directories": {
     "Datasheets and Information": "Documents",
     "Certification": "Documents/Certification",
-    "Datasheets and Information/Diagrams": "Documents/Diagrams"
+    "Datasheets and Information/Diagrams": "Documents/Diagrams",
+    "docs/brochure": "Documents/Brochure",
+    "docs": "Documents"
   },
   "wikiAssets": {}
 }

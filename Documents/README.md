@@ -123,3 +123,5 @@ DitroniX · STEM technology for the community · IPEM SIX
 - [Jumpers](Jumpers/)
 - [Schematics](Schematics/)
 <!-- FILE INDEX END -->
+
+- [Brochure source](Brochure/): editable brochure text and stylesheet.
