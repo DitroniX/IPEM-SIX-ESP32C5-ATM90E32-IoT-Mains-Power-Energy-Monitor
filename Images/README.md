@@ -2,9 +2,11 @@
 
 IPEM SIX photographs, application images and logos.
 
+
 <!-- FILE INDEX START -->
 ## Contents
 
+- [ditronix-logo.png](ditronix-logo.png)
 - [ESP32-C5 Radio Wireless.png](ESP32-C5%20Radio%20Wireless.png)
 - [ESP32-C5-Radio.jpg](ESP32-C5-Radio.jpg)
 - [GitHub WiKi.png](GitHub%20WiKi.png)
@@ -21,5 +23,8 @@ IPEM SIX photographs, application images and logos.
 - [IPEM SIX Logo.png](IPEM%20SIX%20Logo.png)
 - [IPEM SIX Top.png](IPEM%20SIX%20Top.png)
 - [Meatrol-MRC-coils-cropped.svg](Meatrol-MRC-coils-cropped.svg)
+- [union-jack.png](union-jack.png)
+- [wren-overview-esphome.png](wren-overview-esphome.png)
+- [wren-overview-home-assistant.png](wren-overview-home-assistant.png)
 - [YHDC SCT-013 100A-50mA.JPG](YHDC%20SCT-013%20100A-50mA.JPG)
 <!-- FILE INDEX END -->

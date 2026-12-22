@@ -11,10 +11,10 @@
 ## Welcome to IPEM SIX
 
 ## [YouTube Video](https://www.youtube.com/watch?v=qVG5GQhBSsg)
-[![IPEM SIX YouTube Video](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20SIX%20-%20Splash.PNG?raw=true)](https://www.youtube.com/watch?v=qVG5GQhBSsg)
+[![IPEM SIX YouTube Video](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/blob/main/Images/IPEM%20SIX%20-%20Splash.PNG?raw=true)](https://www.youtube.com/watch?v=qVG5GQhBSsg)
 
 
-[![DitroniX WiKi Pages](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/GitHub%20WiKi.png?raw=true)](https://ditronix.github.io/projects/ipem-six/)
+[![DitroniX WiKi Pages](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/blob/main/Images/GitHub%20WiKi.png?raw=true)](https://ditronix.github.io/projects/ipem-six/)
 [![DitroniX Discussions](https://github.com/DitroniX/DitroniX/blob/main/Files/GitHub%20Discussions.png?raw=true)](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/discussions)
 [![ESPHome - Home Assistant Integrations](https://github.com/DitroniX/DitroniX/blob/main/Files/Home%20Assistant%20-ESPHome%20Integration.png?raw=true)](https://ditronix.github.io/projects/home-assistant/)
 [![DitroniX FAQ Pages](https://github.com/DitroniX/DitroniX/blob/main/Files/GitHub%20WiKi%20FAQ.png?raw=true)](https://ditronix.github.io/projects/ipem-six/FAQ.html)
@@ -22,11 +22,11 @@
 
 [**For Latest Project Updates - Click Here**](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/tree/main#updates)
 
-![IPEM SIX overview](Datasheets%20and%20Information/IPEM%20SIX%20-%20Overview.png)
+![IPEM SIX overview](Images/IPEM%20SIX%20-%20Overview.png)
 
-![IPEM SIX board](Datasheets%20and%20Information/IPEM%20SIX%20Top.png)
+![IPEM SIX board](Images/IPEM%20SIX%20Top.png)
 
-![IPEM SIX Connections](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20SIX%20-%20Terminal%20Connections.png)
+![IPEM SIX Connections](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/blob/main/Documents/Diagrams/IPEM%20SIX%20-%20Terminal%20Connections.png)
 
 **IPEM SIX**  is a self-contained, powerful ATM90E32 based, Smart Home and Industry Automation, Real-Time [Mains Power Energy Monitor](https://ditronix.github.io/projects/ipem-six/What-is-a-Power-Energy-Monitor.html) Board, and Kit.  No soldering required.
 
@@ -150,8 +150,8 @@ Buy IPEM SIX boards and complete kits directly from DitroniX. The complete kit i
 | Project resources | Community and support |
 | --- | --- |
 | [Code examples](Code/) for firmware and sketches | [Discussions](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/discussions) for questions and feedback |
-| [Datasheets and information](Datasheets%20and%20Information/) for hardware documentation | [Issues](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/issues) for bug reports and fixes |
-| [Certification](Certification/) for project and component records | [Contact DitroniX](https://ditronix.net/contact/) |
+| [Datasheets and information](Documents/) for hardware documentation | [Issues](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/issues) for bug reports and fixes |
+| [Certification](Documents/Certification/) for project and component records | [Contact DitroniX](https://ditronix.net/contact/) |
 | [Project wiki](https://ditronix.github.io/projects/ipem-six/) for setup and technical guidance | [Other DitroniX projects](https://github.com/DitroniX?tab=repositories) |
 
 [Hackster](https://www.hackster.io/DitroniX) · [X / Twitter](https://twitter.com/DitroniX) · [LinkedIn](https://www.linkedin.com/in/g8puo/) · [Support the STEM projects](https://www.buymeacoffee.com/DitroniX)
@@ -169,3 +169,11 @@ Tags: 	1-3 Phase, 2.4GHz, 3P3W, 5GHz, 90E32, Agriculture, ATM90E32, Board, Delta
 Life is one long exciting learning curve, help others by setting the seed to knowledge.
 
 <p align="center"><a href="https://www.stem.org.uk/"><img src="https://raw.githubusercontent.com/DitroniX/DitroniX/main/Files/STEM%20Learning.png" alt="DitroniX supporting STEM Learning" width="49%"></a> <img src="https://raw.githubusercontent.com/DitroniX/DitroniX/main/Files/STEM%20Ambassadors%20Volunteer.png" alt="STEM Ambassadors Volunteer" width="49%"></p>
+
+## Repository layout
+
+- [Documents](Documents/): [schematics](Documents/Schematics/), [datasheets](Documents/Datasheets/), [diagrams](Documents/Diagrams/), [jumper graphics](Documents/Jumpers/), [guides](Documents/Guides/) and [certification](Documents/Certification/).
+- [Images](Images/): canonical product photographs, logos and application images.
+- [Code](Code/): Arduino and PlatformIO examples, with their existing firmware files.
+
+The Wiki and documentation site use the assets in this repository. The shared documentation publisher updates the website; GitHub Desktop can pull the same source files.
