@@ -1,5 +1,15 @@
 # IPEM SIX | ESP32C5 ATM90E32 IoT Mains Power Energy Monitor
 
+<!-- ditronix-code-introduction -->
+Use this folder to explore the code and firmware for **IPEM SIX**. The available folders include `Arduino`, `PlatformIO`. Choose an example for your hardware, read its README, and check its dependencies and configuration before building or uploading.
+<!-- /ditronix-code-introduction -->
+
+<!-- ditronix-guide-links -->
+## Find a guide
+
+[Getting started](https://docs.ditronix.net/projects/ipem-six/ABC-of-Set-Up-and-Configuration) · [Board devices](https://docs.ditronix.net/projects/ipem-six/Board-Devices-and-Functions) · [Jumper settings](https://docs.ditronix.net/projects/ipem-six/Jumper-Configurations) · [Home Assistant](https://docs.ditronix.net/projects/ipem-six/Home-Assistant---ESPHome) · [FAQ](https://docs.ditronix.net/projects/ipem-six/FAQ) · [Discussions](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/discussions)
+<!-- /ditronix-guide-links -->
+
 ## Reference documents
 
 - [Board devices and functions](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/wiki/Board-Devices-and-Functions)
@@ -52,7 +62,6 @@ Code/
 
 ------------
 
-[![ESPHome - Home Assistant Integrations](https://github.com/DitroniX/DitroniX/blob/main/Files/Home%20Assistant%20-ESPHome%20Integration.png?raw=true)](https://ditronix.github.io/projects/home-assistant/)
 
 This folder contains Example Source Code.
 
