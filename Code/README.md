@@ -7,7 +7,7 @@ Use this folder to explore the code and firmware for **IPEM SIX**. The available
 <!-- ditronix-guide-links -->
 ## Find a guide
 
-[Getting started](https://docs.ditronix.net/projects/ipem-six/ABC-of-Set-Up-and-Configuration) · [Board devices](https://docs.ditronix.net/projects/ipem-six/Board-Devices-and-Functions) · [Jumper settings](https://docs.ditronix.net/projects/ipem-six/Jumper-Configurations) · [Home Assistant](https://docs.ditronix.net/projects/ipem-six/Home-Assistant---ESPHome) · [FAQ](https://docs.ditronix.net/projects/ipem-six/FAQ) · [Discussions](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/discussions)
+[Getting started](https://docs.ditronix.net/projects/ipem-six/ABC-of-Set-Up-and-Configuration) · [Board devices](https://docs.ditronix.net/projects/ipem-six/Board-Devices-and-Functions) · [Jumper settings](https://docs.ditronix.net/projects/ipem-six/Jumper-Configurations) · [Home Assistant](https://docs.ditronix.net/projects/ipem-six/Home-Assistant---ESPHome) · [FAQ](https://docs.ditronix.net/projects/ipem-six/FAQ) · [Board updates](https://docs.ditronix.net/projects/ipem-six/Updates) · [Discussions](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/discussions)
 <!-- /ditronix-guide-links -->
 
 ## Reference documents
