@@ -1,12 +1,29 @@
 # IPEM SIX | ESP32C5 | DUAL ATM90E32AS IoT Mains Power Energy Monitor
 
-**IPEM SIX** is an ESP32-C5 energy-monitoring board with two ATM90E32AS metering devices and six current inputs. Start with the setup guide, choose the jumper configuration for your installation, or explore the Home Assistant integration.
+<!-- ditronix-project-overview -->
+IPEM SIX monitors mains voltage, current, power and energy using an ESP32-C5, two ATM90E32AS metering devices and six current inputs.
+<!-- /ditronix-project-overview -->
 
 <!-- ditronix-guide-links -->
 ## Find a guide
 
 [Getting started](https://docs.ditronix.net/projects/ipem-six/ABC-of-Set-Up-and-Configuration) · [Jumper settings](https://docs.ditronix.net/projects/ipem-six/Jumper-Configurations) · [Home Assistant](https://docs.ditronix.net/projects/ipem-six/Home-Assistant---ESPHome) · [FAQ](https://docs.ditronix.net/projects/ipem-six/FAQ) · [Board updates](https://docs.ditronix.net/projects/ipem-six/Updates) · [Discussions](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/discussions)
 <!-- /ditronix-guide-links -->
+
+<!-- ditronix-project-at-a-glance -->
+## Board at a glance
+
+| What it offers | Details |
+| --- | --- |
+| Metering | Two independent ATM90E32AS devices and six current channels. |
+| Sensors | CT clamps or Rogowski coils, selected for each channel. |
+| Connectivity | ESP32-C5 wireless networking and an RS-485 interface. |
+| Expansion | SPI and I²C ports for a compatible display panel and peripherals. |
+| Development | Arduino, PlatformIO and board-specific ESPHome examples. |
+<!-- /ditronix-project-at-a-glance -->
+
+
+
 
 ## Reference documents
 
