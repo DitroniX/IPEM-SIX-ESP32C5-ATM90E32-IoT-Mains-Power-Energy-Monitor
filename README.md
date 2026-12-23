@@ -1,5 +1,11 @@
 # IPEM SIX | ESP32C5 | DUAL ATM90E32AS IoT Mains Power Energy Monitor
 
+**IPEM SIX** is an ESP32-C5 energy-monitoring board with two ATM90E32AS metering devices and six current inputs. Start with the setup guide, choose the jumper configuration for your installation, or explore the Home Assistant integration.
+
+## Find a guide
+
+[Getting started](https://docs.ditronix.net/projects/ipem-six/ABC-of-Set-Up-and-Configuration) · [Jumper settings](https://docs.ditronix.net/projects/ipem-six/Jumper-Configurations) · [Home Assistant](https://docs.ditronix.net/projects/ipem-six/Home-Assistant---ESPHome) · [FAQ](https://docs.ditronix.net/projects/ipem-six/FAQ) · [Discussions](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/discussions)
+
 ## Reference documents
 
 - [ATM90E32 register reference](https://ditronix.github.io/projects/ipem-six/ATM90E32-Registers)
@@ -8,17 +14,11 @@
 
 **Supporting STEM Electronic Internet of Things & Home Automation Technology for Smart Energy Monitoring**
 
-## Welcome to IPEM SIX
 
 ## [YouTube Video](https://www.youtube.com/watch?v=qVG5GQhBSsg)
 [![IPEM SIX YouTube Video](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/blob/main/Images/IPEM%20SIX%20-%20Splash.PNG?raw=true)](https://www.youtube.com/watch?v=qVG5GQhBSsg)
 
 
-[![DitroniX WiKi Pages](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/blob/main/Images/GitHub%20WiKi.png?raw=true)](https://ditronix.github.io/projects/ipem-six/)
-[![DitroniX Discussions](https://github.com/DitroniX/DitroniX/blob/main/Files/GitHub%20Discussions.png?raw=true)](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/discussions)
-[![ESPHome - Home Assistant Integrations](https://github.com/DitroniX/DitroniX/blob/main/Files/Home%20Assistant%20-ESPHome%20Integration.png?raw=true)](https://ditronix.github.io/projects/home-assistant/)
-[![DitroniX FAQ Pages](https://github.com/DitroniX/DitroniX/blob/main/Files/GitHub%20WiKi%20FAQ.png?raw=true)](https://ditronix.github.io/projects/ipem-six/FAQ.html)
-[![Compare DitroniX Mains Power IoT Energy Monitor Options](https://raw.githubusercontent.com/DitroniX/DitroniX/main/Files/Compare%20DitroniX%20Energy%20Monitors.png)](https://ditronix.net/pages/compare-mains-power-energy-monitors)
 
 [**For Latest Project Updates - Click Here**](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/tree/main#updates)
 
