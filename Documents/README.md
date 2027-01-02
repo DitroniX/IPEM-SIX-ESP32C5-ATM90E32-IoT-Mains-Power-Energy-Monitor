@@ -89,7 +89,7 @@ Hardware reference files, component documents and design graphics available in t
 - [IPEM SIX Logo](../Images/IPEM%20SIX%20Logo.png)
 - [IPEM SIX Pin Matrix](Diagrams/IPEM%20SIX%20Pin%20Matrix.png)
 - [IPEM SIX Top](../Images/IPEM%20SIX%20Top.png)
-- [Meatrol-MRC-coils-cropped](../Images/Meatrol-MRC-coils-cropped.svg)
+- 
 - [Non-intrusive load monitoring (NILM) Example](Diagrams/Non-intrusive%20load%20monitoring%20(NILM)%20Example.png)
 - [Serial Port Notifier Added](Guides/Serial%20Port%20Notifier%20Added.png)
 - [Serial Port Notifier Removed](Guides/Serial%20Port%20Notifier%20Removed.png)
